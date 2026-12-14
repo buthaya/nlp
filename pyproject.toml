@@ -1,0 +1,35 @@
+[project]
+name = "nlp"
+version = "0.1.0"
+description = "Module NLP & LLM du DU IA : Finance & Actuariat (Sorbonne Université) : de BM25 à un RAG sur la réglementation financière"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # séance 1 : texte, tokenisation, recherche lexicale
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "rank-bm25>=0.2.2",
+    "pypdf>=5.0",
+    "matplotlib>=3.9",
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    # séances 2 à 4 : encodeurs pré-entraînés (BERT, CamemBERT, FinBERT)
+    "torch>=2.5",
+    "transformers>=4.46",
+    "sentence-transformers>=3.2",
+]
+
+# Les dépendances des séances suivantes (peft, langchain, chromadb…) seront ajoutées avec ces séances.
+
+[tool.uv]
+package = false
+
+# Sous Linux, PyTorch en version CPU (la version par défaut embarque CUDA : plusieurs Go).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

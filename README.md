@@ -1,1 +1,73 @@
-# nlp
+# NLP & LLM · DU IA : Finance & Actuariat
+
+Module « NLP — Traitement du Langage Naturel - LLM » du Diplôme Universitaire IA : Finance & Actuariat,
+Sorbonne Université, 2026-2027. 8 séances de 2h30 (18h30-21h), sur Zoom, en français.
+
+Ce dépôt contient ce dont vous avez besoin pour les TP : les notebooks, le corpus et les questions d'évaluation.
+Les notebooks de chaque séance y sont ajoutés avant la séance : faites un `git pull` avant chaque séance.
+
+## Les séances
+
+| # | Date | Séance | Notebook |
+|---|---|---|---|
+| 1 | lun. 14/12 | Tokenisation, Word2Vec, BM25 | [`seances/01-tokenisation-et-word2vec/tp-bm25.ipynb`](seances/01-tokenisation-et-word2vec/tp-bm25.ipynb) |
+| 2 | mar. 15/12 | BERT et RoBERTa | ajouté avant la séance |
+| 3 | mer. 16/12 | FinBERT | ajouté avant la séance |
+| 4 | lun. 21/12 | Classification et NER | ajouté avant la séance |
+| 5 | mar. 22/12 | GPT, Claude et prompting avancé | ajouté avant la séance |
+| 6 | mer. 23/12 | Fine-tuning, LoRA et QLoRA | ajouté avant la séance |
+| 7 | lun. 4/01 | RAG | ajouté avant la séance |
+| 8 | mar. 5/01 | LangChain, chaînes et agents | ajouté avant la séance |
+
+Le projet de fin de module est présenté en séance 1.
+
+## Installation
+
+Le cours utilise Python 3.12 et [uv](https://docs.astral.sh/uv/), qui installe la bonne version de Python et les paquets pour vous.
+
+1. Installer uv :
+   - macOS / Linux : `curl -LsSf https://astral.sh/uv/install.sh | sh`
+   - Windows (PowerShell) : `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
+2. Récupérer le dépôt et installer l'environnement :
+   ```bash
+   git clone https://github.com/buthaya/nlp.git
+   cd nlp
+   uv sync
+   ```
+3. Vérifier que tout marche :
+   ```bash
+   uv run python scripts/verifier_installation.py
+   ```
+4. Lancer Jupyter : `uv run jupyter lab`, puis ouvrir le notebook de la séance.
+
+Si votre machine pose problème, chaque notebook s'ouvre aussi dans Google Colab (Fichier › Importer le notebook › GitHub,
+puis l'adresse de ce dépôt) : la première cellule installe les paquets et télécharge le dépôt.
+
+## Avant chaque séance
+
+1. À la racine du dépôt : `git pull`, pour récupérer le notebook du jour.
+2. Ouvrez le notebook et lancez sa première cellule. Si elle tourne sans erreur, vous êtes prêts.
+
+À partir de la séance 2, les TP utilisent des modèles pré-entraînés téléchargés depuis HuggingFace.
+On lance leur téléchargement pendant le dernier TP de la séance précédente, pour ne pas l'attendre ensuite :
+
+| Pour la séance | Commande, lancée pendant le dernier TP de la séance d'avant | Taille |
+|---|---|---|
+| 2 | `uv run python scripts/telecharger_ressources.py --seance 2` | environ 1,4 Go |
+| 3 | `uv run python scripts/telecharger_ressources.py --seance 3` | environ 3 Go, dont 0,9 Go déjà téléchargé pour la séance 2 |
+
+Les modèles sont gardés dans `~/.cache/huggingface` : ils ne se téléchargent qu'une fois par machine.
+
+**Dans Colab**, rien ne se garde d'une session à l'autre : ouvrez le notebook dès 18h30, choisissez le GPU
+(Exécution › Modifier le type d'exécution › T4), puis lancez la première cellule. Elle télécharge les modèles
+pendant l'introduction, en quelques minutes.
+
+## Le corpus
+
+Dix textes réglementaires publics en français (RGPD, IFRS 9, Solvabilité II), dans `corpus/documents/`.
+Leur liste et leurs sources sont dans [`corpus/README.md`](corpus/README.md).
+
+## Avec un copilot
+
+Si vous travaillez avec un assistant de code (Copilot, Claude, Codex…), il lit [AGENTS.md](AGENTS.md) :
+il vous aidera à comprendre plutôt qu'à répondre à votre place, et il ne remplira pas les cellules « ✍️ Sans IA ».
