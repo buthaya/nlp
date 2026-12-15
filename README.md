@@ -12,7 +12,7 @@ Les notebooks de chaque séance y sont ajoutés avant la séance : faites un `gi
 |---|---|---|---|
 | 1 | lun. 14/12 | Tokenisation, Word2Vec, BM25 | [`seances/01-tokenisation-et-word2vec/tp-bm25.ipynb`](seances/01-tokenisation-et-word2vec/tp-bm25.ipynb) |
 | 2 | mar. 15/12 | BERT et RoBERTa | [`seances/02-bert-et-roberta/tp-recherche-dense.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense.ipynb) |
-| 3 | mer. 16/12 | FinBERT | ajouté avant la séance |
+| 3 | mer. 16/12 | FinBERT | [`seances/03-finbert/tp-choisir-son-encodeur.ipynb`](seances/03-finbert/tp-choisir-son-encodeur.ipynb) |
 | 4 | lun. 21/12 | Classification et NER | ajouté avant la séance |
 | 5 | mar. 22/12 | GPT, Claude et prompting avancé | ajouté avant la séance |
 | 6 | mer. 23/12 | Fine-tuning, LoRA et QLoRA | ajouté avant la séance |
