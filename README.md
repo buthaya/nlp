@@ -15,8 +15,8 @@ Après la séance, on ajoute le cours (en HTML et en PDF) et le corrigé du TP.
 | 2 | mar. 15/12 | BERT et RoBERTa | [`tp-recherche-dense.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense.ipynb) | [HTML](seances/02-bert-et-roberta/slides.html) · [PDF](seances/02-bert-et-roberta/slides.pdf) | [`tp-recherche-dense-corrige.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense-corrige.ipynb) |
 | 3 | mer. 16/12 | FinBERT | [`tp-choisir-son-encodeur.ipynb`](seances/03-finbert/tp-choisir-son-encodeur.ipynb) | [HTML](seances/03-finbert/slides.html) · [PDF](seances/03-finbert/slides.pdf) | [`tp-choisir-son-encodeur-corrige.ipynb`](seances/03-finbert/tp-choisir-son-encodeur-corrige.ipynb) |
 | 4 | lun. 21/12 | Classification et NER | [`tp-etiqueter-les-passages.ipynb`](seances/04-classification-et-ner/tp-etiqueter-les-passages.ipynb) | après la séance | après la séance |
-| 5 | mar. 22/12 | GPT, Claude et prompting avancé | ajouté avant la séance | après la séance | après la séance |
-| 6 | mer. 23/12 | Fine-tuning, LoRA et QLoRA | ajouté avant la séance | après la séance | après la séance |
+| 5 | mar. 22/12 | GPT, Claude et prompting avancé | [`tp-faire-parler-un-llm.ipynb`](seances/05-gpt-claude-prompting-avance/tp-faire-parler-un-llm.ipynb) | après la séance | après la séance |
+| 6 | mer. 23/12 | Fine-tuning, LoRA et QLoRA | [`tp-adapter-un-llm.ipynb`](seances/06-fine-tuning-lora-qlora/tp-adapter-un-llm.ipynb) | après la séance | après la séance |
 | 7 | lun. 4/01 | RAG | ajouté avant la séance | après la séance | après la séance |
 | 8 | mar. 5/01 | LangChain, chaînes et agents | ajouté avant la séance | après la séance | après la séance |
 
@@ -60,6 +60,8 @@ On lance leur téléchargement pendant le dernier TP de la séance précédente,
 |---|---|---|
 | 2 | `uv run python scripts/telecharger_ressources.py --seance 2`, ou la première cellule du notebook, lancée dès 18h30 | environ 1,4 Go |
 | 3 | `uv run python scripts/telecharger_ressources.py --seance 3` | environ 3 Go, dont 0,9 Go déjà téléchargé pour la séance 2 |
+| 5 | `uv run python scripts/telecharger_ressources.py --seance 5` | environ 2,7 Go |
+| 6 | `uv run python scripts/telecharger_ressources.py --seance 6`, ou la section 9 du notebook de la séance 5 | environ 4 Go de plus |
 
 Les modèles sont gardés dans `~/.cache/huggingface` : ils ne se téléchargent qu'une fois par machine.
 
