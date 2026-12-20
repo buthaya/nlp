@@ -231,3 +231,7 @@ corpus/embeddings-*.npy
 live/etudiants.csv
 live/codes-a-envoyer.csv
 live/*.sqlite3
+
+# Fichiers écrits par les notebooks des séances 4 et 6
+corpus/metadonnees.csv
+adaptateurs/

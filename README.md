@@ -14,7 +14,7 @@ Après la séance, on ajoute le cours (en HTML et en PDF) et le corrigé du TP.
 | 1 | lun. 14/12 | Tokenisation, Word2Vec, BM25 | [`tp-bm25.ipynb`](seances/01-tokenisation-et-word2vec/tp-bm25.ipynb) | [HTML](seances/01-tokenisation-et-word2vec/slides.html) · [PDF](seances/01-tokenisation-et-word2vec/slides.pdf) | [`tp-bm25-corrige.ipynb`](seances/01-tokenisation-et-word2vec/tp-bm25-corrige.ipynb) |
 | 2 | mar. 15/12 | BERT et RoBERTa | [`tp-recherche-dense.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense.ipynb) | [HTML](seances/02-bert-et-roberta/slides.html) · [PDF](seances/02-bert-et-roberta/slides.pdf) | [`tp-recherche-dense-corrige.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense-corrige.ipynb) |
 | 3 | mer. 16/12 | FinBERT | [`tp-choisir-son-encodeur.ipynb`](seances/03-finbert/tp-choisir-son-encodeur.ipynb) | [HTML](seances/03-finbert/slides.html) · [PDF](seances/03-finbert/slides.pdf) | [`tp-choisir-son-encodeur-corrige.ipynb`](seances/03-finbert/tp-choisir-son-encodeur-corrige.ipynb) |
-| 4 | lun. 21/12 | Classification et NER | ajouté avant la séance | après la séance | après la séance |
+| 4 | lun. 21/12 | Classification et NER | [`tp-etiqueter-les-passages.ipynb`](seances/04-classification-et-ner/tp-etiqueter-les-passages.ipynb) | après la séance | après la séance |
 | 5 | mar. 22/12 | GPT, Claude et prompting avancé | ajouté avant la séance | après la séance | après la séance |
 | 6 | mer. 23/12 | Fine-tuning, LoRA et QLoRA | ajouté avant la séance | après la séance | après la séance |
 | 7 | lun. 4/01 | RAG | ajouté avant la séance | après la séance | après la séance |

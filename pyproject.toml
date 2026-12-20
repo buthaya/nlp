@@ -18,9 +18,11 @@ dependencies = [
     "torch>=2.5",
     "transformers>=4.46",
     "sentence-transformers>=3.2",
+    # séance 6 : adaptateurs LoRA
+    "peft>=0.15",
 ]
 
-# Les dépendances des séances suivantes (peft, langchain, chromadb…) seront ajoutées avec ces séances.
+# Les dépendances des séances suivantes (langchain, chromadb…) seront ajoutées avec ces séances.
 
 [tool.uv]
 package = false

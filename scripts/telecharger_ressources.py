@@ -31,6 +31,17 @@ MODELES = {
         ("google-bert/bert-base-multilingual-cased", "mlm"),
         ("intfloat/multilingual-e5-small", "phrases"),
     ],
+    4: [
+        ("intfloat/multilingual-e5-small", "phrases"),
+    ],
+    5: [
+        ("Qwen/Qwen3-0.6B-Base", "causal"),
+        ("Qwen/Qwen3-0.6B", "causal"),
+    ],
+    6: [
+        ("Qwen/Qwen3-0.6B", "causal"),
+        ("Qwen/Qwen3-1.7B", "causal"),
+    ],
 }
 
 
@@ -41,6 +52,10 @@ def charger(nom: str, facon: str) -> None:
     elif facon == "reclasseur":
         from sentence_transformers import CrossEncoder
         CrossEncoder(nom, device="cpu")
+    elif facon == "causal":
+        # modèle génératif : on télécharge seulement les fichiers, sans le charger en mémoire
+        from huggingface_hub import snapshot_download
+        snapshot_download(nom, allow_patterns=["*.json", "*.safetensors", "*.txt"])
     elif facon == "finbert":
         # ce modèle n'a pas de configuration de tokeniseur : on la donne explicitement
         from transformers import BertForMaskedLM, BertTokenizerFast
