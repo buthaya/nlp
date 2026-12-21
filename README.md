@@ -14,7 +14,7 @@ Après la séance, on ajoute le cours (en HTML et en PDF) et le corrigé du TP.
 | 1 | lun. 14/12 | Tokenisation, Word2Vec, BM25 | [`tp-bm25.ipynb`](seances/01-tokenisation-et-word2vec/tp-bm25.ipynb) | [HTML](seances/01-tokenisation-et-word2vec/slides.html) · [PDF](seances/01-tokenisation-et-word2vec/slides.pdf) | [`tp-bm25-corrige.ipynb`](seances/01-tokenisation-et-word2vec/tp-bm25-corrige.ipynb) |
 | 2 | mar. 15/12 | BERT et RoBERTa | [`tp-recherche-dense.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense.ipynb) | [HTML](seances/02-bert-et-roberta/slides.html) · [PDF](seances/02-bert-et-roberta/slides.pdf) | [`tp-recherche-dense-corrige.ipynb`](seances/02-bert-et-roberta/tp-recherche-dense-corrige.ipynb) |
 | 3 | mer. 16/12 | FinBERT | [`tp-choisir-son-encodeur.ipynb`](seances/03-finbert/tp-choisir-son-encodeur.ipynb) | [HTML](seances/03-finbert/slides.html) · [PDF](seances/03-finbert/slides.pdf) | [`tp-choisir-son-encodeur-corrige.ipynb`](seances/03-finbert/tp-choisir-son-encodeur-corrige.ipynb) |
-| 4 | lun. 21/12 | Classification et NER | [`tp-etiqueter-les-passages.ipynb`](seances/04-classification-et-ner/tp-etiqueter-les-passages.ipynb) | après la séance | après la séance |
+| 4 | lun. 21/12 | Classification et NER | [`tp-etiqueter-les-passages.ipynb`](seances/04-classification-et-ner/tp-etiqueter-les-passages.ipynb) | [HTML](seances/04-classification-et-ner/slides.html) · [PDF](seances/04-classification-et-ner/slides.pdf) | [`tp-etiqueter-les-passages-corrige.ipynb`](seances/04-classification-et-ner/tp-etiqueter-les-passages-corrige.ipynb) |
 | 5 | mar. 22/12 | GPT, Claude et prompting avancé | [`tp-faire-parler-un-llm.ipynb`](seances/05-gpt-claude-prompting-avance/tp-faire-parler-un-llm.ipynb) | après la séance | après la séance |
 | 6 | mer. 23/12 | Fine-tuning, LoRA et QLoRA | [`tp-adapter-un-llm.ipynb`](seances/06-fine-tuning-lora-qlora/tp-adapter-un-llm.ipynb) | après la séance | après la séance |
 | 7 | lun. 4/01 | RAG | ajouté avant la séance | après la séance | après la séance |
@@ -24,7 +24,17 @@ Le cours en HTML s'ouvre dans un navigateur, sans connexion : flèches gauche et
 Il se télécharge depuis la page du fichier sur GitHub (bouton « Download raw file ») ; GitHub ne l'affiche pas lui-même.
 Le PDF montre chaque slide dans son état final. Les quiz notés n'y sont pas.
 
-Le projet de fin de module est présenté en séance 1.
+## Le projet
+
+Projet **individuel**, défini par le syllabus du module : construire un assistant IA ou un pipeline NLP appliqué à
+un cas d'usage financier ou réglementaire, au choix parmi trois sujets :
+
+- un assistant réglementaire RAG : répondre à des questions sur des documents réglementaires ;
+- la classification de rapports financiers : catégoriser des rapports annuels et en extraire des indicateurs ;
+- l'extraction d'entités contractuelles : extraire clauses et entités de contrats financiers.
+
+Livrables : un notebook ou une application commentée, et des slides. Soutenance de 20 minutes, suivie de 10 minutes
+de questions. Les attentes, les données disponibles et la grille d'évaluation sont présentées en séance 8.
 
 ## Installation
 
